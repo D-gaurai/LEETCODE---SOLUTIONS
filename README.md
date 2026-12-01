@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2404-most-frequent-even-element](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/2404-most-frequent-even-element) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2951-find-the-peaks](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/2951-find-the-peaks) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1952-three-divisors](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/1952-three-divisors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2951-find-the-peaks](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
 |  |
 | ------- |
