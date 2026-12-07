@@ -483,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0032-longest-valid-parentheses) |
+| [0145-binary-tree-postorder-traversal](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0739-daily-temperatures) |
@@ -577,4 +578,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Tree
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/gdeepanshu327-debug/DSA--PRACTICE/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
